@@ -2,3 +2,8 @@
 .git/**
 .gitignore
 extras/**
+images/python.png
+images/css.png
+images/diff.png
+images/high-contrast.png
+images/blur.png
