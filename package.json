@@ -1,0 +1,42 @@
+{
+  "name": "glass-anthracite",
+  "displayName": "Glass Anthracite",
+  "description": "A calm anthracite dark theme with a soft blue accent.",
+  "version": "0.3.0",
+  "publisher": "shahzaib30",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark",
+    "anthracite",
+    "hyprland"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Glass Anthracite",
+        "uiTheme": "vs-dark",
+        "path": "./themes/glass-anthracite.json"
+      },
+      {
+        "label": "Glass Anthracite High Contrast",
+        "uiTheme": "vs-dark",
+        "path": "./themes/glass-anthracite-high-contrast.json"
+      }
+    ]
+  },
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shahzaib30/glass-anthracite-vscode.git"
+  },
+  "galleryBanner": {
+    "color": "#151719",
+    "theme": "dark"
+  }
+}

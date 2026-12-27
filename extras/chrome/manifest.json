@@ -1,0 +1,70 @@
+{
+  "manifest_version": 3,
+  "name": "Glass Anthracite",
+  "version": "1.0",
+  "description": "Anthracite theme with a soft blue accent.",
+  "theme": {
+    "colors": {
+      "frame": [
+        18,
+        20,
+        22
+      ],
+      "frame_inactive": [
+        18,
+        20,
+        22
+      ],
+      "toolbar": [
+        29,
+        32,
+        35
+      ],
+      "tab_text": [
+        255,
+        255,
+        255
+      ],
+      "tab_background_text": [
+        154,
+        168,
+        176
+      ],
+      "bookmark_text": [
+        204,
+        219,
+        227
+      ],
+      "toolbar_button_icon": [
+        130,
+        170,
+        255
+      ],
+      "omnibox_background": [
+        21,
+        23,
+        25
+      ],
+      "omnibox_text": [
+        204,
+        219,
+        227
+      ],
+      "ntp_background": [
+        21,
+        23,
+        25
+      ],
+      "ntp_text": [
+        204,
+        219,
+        227
+      ],
+      "ntp_link": [
+        130,
+        170,
+        255
+      ]
+    }
+  }
+}
