@@ -15,6 +15,29 @@ npx @vscode/vsce package
 code --install-extension glass-anthracite-*.vsix
 ```
 
+## Recommended settings
+
+A theme cannot set these, so add the ones you like to `settings.json`:
+
+```json
+{
+  "editor.fontFamily": "'JetBrainsMono Nerd Font', monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.6,
+  "editor.cursorBlinking": "smooth",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.smoothScrolling": true,
+  "editor.minimap.enabled": false,
+  "workbench.activityBar.location": "top"
+}
+```
+
+- **Font:** [JetBrainsMono Nerd Font](https://www.nerdfonts.com/), with ligatures.
+- **Reading comfort:** font size 14 and line height 1.6.
+- **Cursor motion:** smooth blinking, gliding and scrolling.
+- **Less clutter:** no minimap, and the activity bar moved to the top.
+
 ## Blur (Hyprland only)
 
 A VS Code theme cannot blur. On Hyprland, add this to `hyprland.lua`:
@@ -23,7 +46,7 @@ A VS Code theme cannot blur. On Hyprland, add this to `hyprland.lua`:
 hl.window_rule({
     name    = "vscode-glass",
     match   = { class = "^(com\\.microsoft\\.VSCode)$" },
-    opacity = "0.92 0.92",
+    opacity = "0.80 0.80",
 })
 ```
 
